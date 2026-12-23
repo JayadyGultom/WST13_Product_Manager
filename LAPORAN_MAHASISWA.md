@@ -2,7 +2,7 @@
 Nama:   Jayady Managam Gultom
 NPM:    12523027
 Kelas:  Teknik Informatika - A
-URL GitHub: (isi setelah repository diunggah)
+URL GitHub: https://github.com/JayadyGultom/WST13_Product_Manager.git
 
 ## 1. Pemeriksaan lingkungan
 Docker Engine Community 29.10.2 berjalan di Ubuntu WSL dengan Docker Compose 5.8.1. Docker CLI Windows tidak terhubung ke Engine; perintah dijalankan melalui WSL sebagai root karena user WSL biasa tidak memiliki izin ke `/var/run/docker.sock`.
@@ -47,4 +47,4 @@ Unit test memeriksa fungsi atau logika secara terpisah, sedangkan browser E2E te
 
 ![Ringkasan hasil pengujian Playwright](hasil-akhir.png)
 
-URL GitHub masih perlu diisi setelah repository diunggah.
+URL GitHub untuk pengumpulan: https://github.com/JayadyGultom/WST13_Product_Manager.git
